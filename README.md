@@ -18,3 +18,24 @@ O projeto tem como objetivo **aprimorar meus conhecimentos em Front-End** e apli
 - **CSS3**
 - **JavaScript** 
 ---
+
+## 📁 Estrutura do Projeto
+```
+Home/
+  Html/index.html     # Página inicial (Drop Good Luck)
+  css/style.css
+  image/
+Sobre/
+  Html/sobre.html     # Quem somos, mídia social e representantes
+  css/style.css
+  image/ video/
+```
+
+## ▶️ Como visualizar
+Projeto estático, sem build. Clone o repositório e abra `Home/Html/index.html` no navegador
+(ou use a extensão Live Server do VS Code).
+
+## 🗺️ Próximos passos
+- [ ] Página de Produtos
+- [ ] Página de Login
+- [ ] Substituir os dados de contato fictícios do rodapé
